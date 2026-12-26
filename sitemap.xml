@@ -5,6 +5,10 @@
 <loc>https://liapin-light.github.io/</loc>
 </url>
 <url>
+<loc>https://liapin-light.github.io/o-sebe/</loc>
+<lastmod>2026-12-26T17:31:56+03:00</lastmod>
+</url>
+<url>
 <loc>https://liapin-light.github.io/opera-dzhokonda/</loc>
 <lastmod>2026-12-26T17:09:54+03:00</lastmod>
 <image:image>
@@ -75,5 +79,9 @@
 <image:loc>https://liapin-light.github.io/media/posts/1/gallery/15.jpg</image:loc>
 <image:title><![CDATA[]]></image:title>
 </image:image>
+</url>
+<url>
+<loc>https://liapin-light.github.io/proekty/</loc>
+<lastmod>2026-12-26T17:29:39+03:00</lastmod>
 </url>
 </urlset>
